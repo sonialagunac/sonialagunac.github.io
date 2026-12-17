@@ -8,7 +8,7 @@ authors:
 - Thomas Hofmann
 - Julia E. Vogt
 
-date: "2027-01-16"
+date: "2026-12-15"
 publication_types: ["paper-conference"] # ["article"], ["article-journal"] or ['paper-conference']
 
 # Publication name and optional abbreviated publication name

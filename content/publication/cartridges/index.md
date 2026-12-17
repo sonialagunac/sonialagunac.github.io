@@ -7,7 +7,7 @@ authors:
 - Pierre Ablin
 - Eleonora Gualdoni
 
-date: "2027-01-17"
+date: "2026-12-16"
 publication_types: ["paper-conference"] # ["article"], ["article-journal"] or ['paper-conference']
 
 # Publication name and optional abbreviated publication name
