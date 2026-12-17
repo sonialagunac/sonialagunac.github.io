@@ -7,7 +7,7 @@ authors:
 - Alain Ryser
 - Irene Cannistraci
 - Julia E. Vogt
-date: "2026-09-26"
+date: "2026-09-27"
 publication_types: ["paper-conference"] # ["article"], ["article-journal"] or ['paper-conference']
 
 # Publication name and optional abbreviated publication name.

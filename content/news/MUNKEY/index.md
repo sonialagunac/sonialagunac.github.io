@@ -1,6 +1,6 @@
 ---
 title: 📝 MUNKEY (Machine Unlearning) got accepted at NeurIPS 2026🇦🇺 and ReGUn at TMLR!
-summary: Checkout the preprint!
+summary: Checkout the preprints!
 date: 2026-09-26
 ---
 

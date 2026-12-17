@@ -8,7 +8,7 @@ authors:
 - Pierre Ablin
 - Marco Cuturi
 
-date: "2026-08-20"
+date: "2026-09-26"
 publication_types: ["paper-conference"] # ["article"], ["article-journal"] or ['paper-conference']
 
 # Publication name and optional abbreviated publication name
