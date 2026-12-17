@@ -8,12 +8,12 @@ authors:
 - Thomas Hofmann
 - Julia E. Vogt
 
-date: "2026-09-25"
+date: "2026-12-16"
 publication_types: ["paper-conference"] # ["article"], ["article-journal"] or ['paper-conference']
 
 # Publication name and optional abbreviated publication name
-publication: "Preprint - Arxiv"
+publication: "*In ICLR 2027*"
 publication_short: ""
-featured: false
+featured: true
 url_pdf: https://arxiv.org/pdf/2609.34965
 ---
