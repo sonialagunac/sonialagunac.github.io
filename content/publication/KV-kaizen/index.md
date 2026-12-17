@@ -9,7 +9,7 @@ authors:
 - David Grangier
 - Marco Cuturi
 
-date: "2026-09-25"
+date: "2026-09-24"
 publication_types: ["paper-conference"] # ["article"], ["article-journal"] or ['paper-conference']
 
 # Publication name and optional abbreviated publication name
